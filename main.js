@@ -39,7 +39,7 @@ const translations = {
     // Products
     productsTag: '产品系列',
     productsTitle: '断路器 & 接线端子',
-    productsDesc: '8款MCCB塑壳断路器 + MCB微型断路器 + DIN导轨接线端子，覆盖全场景需求',
+    productsDesc: '9款MCCB塑壳断路器 + 7款接线端子，覆盖全场景需求',
     terminalsTitle: '接线端子系列',
     terminalsDesc: 'DIN导轨式、镀锡纯铜、IP65防护——专为南美湿热环境设计',
     // Applications
@@ -93,7 +93,7 @@ const translations = {
     emailLabel: '邮箱',
     whatsappLabel: 'WhatsApp',
     factoryLabel: '工厂地址',
-    factoryAddress: '浙江省乐清市柳市镇高四村',
+    factoryAddress: '浙江省乐清市柳市镇高斯村',
     formTitle: '快速询盘',
     labelName: '姓名',
     labelCompany: '公司名称',
@@ -110,7 +110,33 @@ const translations = {
     productBtn: '立即询盘',
     // Form subject
     formSubject: '来自 YQ DuOQuan 网站询盘',
-    formThanks: '询盘已提交，我们将尽快联系您！'
+    formThanks: '询盘已提交，我们将尽快联系您！',
+    // Blog / Spec / FAQ / Cases (NEW 2026-08-24)
+    navFAQ: '常见问题',
+    navCases: '客户案例',
+    navBlog: '行业知识',
+    heroBadgeEXW: '📦 EXW 条款',
+    feature4: '🚀 样品 7 个工作日出货，大货 15-20 个工作日',
+    specTag: '参数速查',
+    specTitle: '全系列技术参数对照表',
+    specDesc: '一表看懂 9 款 MCCB 的框架等级、额定电流、分断能力与适用市场',
+    specColModel: '型号',
+    specColFrame: '框架等级 (AF)',
+    specColCurrent: '额定电流 (In)',
+    specColPoles: '极数',
+    specColBreaking: '分断能力 (Icu)',
+    specColMarket: '主推市场',
+    specNote: '※ 以上参数以产品铭牌与出厂规格书为准，如需完整 datasheet（英文/西班牙语）请通过 WhatsApp 或邮件索取。',
+    faqTag: '常见问题',
+    faqTitle: '客户常见问题',
+    faqDesc: '快速解答您最关心的问题',
+    casesTag: '客户案例',
+    casesTitle: '合作案例',
+    casesDesc: '来自南美市场的真实合作经验与客户故事',
+    blogTag: '行业知识',
+    blogTitle: '采购指南与技术科普',
+    blogDesc: '面向南美采购商与工程师的实用文章，助您选型与合规',
+    blogReadMore: '阅读全文'
   },
 
   en: {
@@ -139,7 +165,7 @@ const translations = {
     // Products
     productsTag: 'PRODUCTS',
     productsTitle: 'Circuit Breakers & Terminal Connectors',
-    productsDesc: '8 MCCB series + MCB breakers + DIN-rail terminal connectors for full-scenario coverage',
+    productsDesc: '9 MCCB series + 7 terminal connector series for full-scenario coverage',
     terminalsTitle: 'Terminal Connector Series',
     terminalsDesc: 'DIN-rail, tin-plated pure copper, IP65 — built for South America\'s humid environments',
     // Applications
@@ -210,7 +236,33 @@ const translations = {
     productBtn: 'Inquire Now',
     // Form subject
     formSubject: 'YQ DuOQuan Website Inquiry',
-    formThanks: 'Inquiry submitted. We will contact you soon!'
+    formThanks: 'Inquiry submitted. We will contact you soon!',
+    // Blog / Spec / FAQ / Cases (NEW 2026-08-24)
+    navFAQ: 'FAQ',
+    navCases: 'Cases',
+    navBlog: 'Blog',
+    heroBadgeEXW: '📦 EXW Terms',
+    feature4: '🚀 Samples ship in 7 working days; bulk orders in 15-20 working days',
+    specTag: 'SPECS',
+    specTitle: 'Full Range Technical Specification Table',
+    specDesc: 'Compare frame size, rated current, breaking capacity and target markets of all 9 MCCB models at a glance',
+    specColModel: 'Model',
+    specColFrame: 'Frame (AF)',
+    specColCurrent: 'Rated Current (In)',
+    specColPoles: 'Poles',
+    specColBreaking: 'Breaking Capacity (Icu)',
+    specColMarket: 'Key Markets',
+    specNote: '※ Specifications are subject to the product nameplate and factory datasheet. Full datasheets (EN/ES) are available on request via WhatsApp or email.',
+    faqTag: 'FAQ',
+    faqTitle: 'Frequently Asked Questions',
+    faqDesc: 'Quick answers to your most common questions',
+    casesTag: 'CASES',
+    casesTitle: 'Customer Cases',
+    casesDesc: 'Real cooperation experiences and customer stories from South America',
+    blogTag: 'Industry Insights',
+    blogTitle: 'Buying Guides & Technical Articles',
+    blogDesc: 'Practical articles for South American buyers and engineers',
+    blogReadMore: 'Read More'
   },
 
   es: {
@@ -239,7 +291,7 @@ const translations = {
     // Products
     productsTag: 'PRODUCTOS',
     productsTitle: 'Interruptores y Terminales',
-    productsDesc: '8 series MCCB + MCB + terminales DIN para cobertura total',
+    productsDesc: '9 series MCCB + 7 series de terminales para cobertura total',
     terminalsTitle: 'Serie de Terminales',
     terminalsDesc: 'Riel DIN, cobre estañado, IP65 — diseñado para ambientes húmedos de Sudamérica',
     // Applications
@@ -310,7 +362,33 @@ const translations = {
     productBtn: 'Consultar Ahora',
     // Form subject
     formSubject: 'Consulta desde el sitio web de YQ DuOQuan',
-    formThanks: 'Consulta enviada. ¡Nos pondremos en contacto pronto!'
+    formThanks: 'Consulta enviada. ¡Nos pondremos en contacto pronto!',
+    // Blog / Spec / FAQ / Cases (NEW 2026-08-24)
+    navFAQ: 'Preguntas',
+    navCases: 'Casos',
+    navBlog: 'Blog',
+    heroBadgeEXW: '📦 Términos EXW',
+    feature4: '🚀 Muestras en 7 días hábiles; pedidos grandes en 15-20 días hábiles',
+    specTag: 'ESPECIFICACIONES',
+    specTitle: 'Tabla Técnica de Toda la Gama',
+    specDesc: 'Compare tamaño de marco, corriente nominal, capacidad de corte y mercados de los 9 modelos MCCB de un vistazo',
+    specColModel: 'Modelo',
+    specColFrame: 'Marco (AF)',
+    specColCurrent: 'Corriente Nominal (In)',
+    specColPoles: 'Polos',
+    specColBreaking: 'Capacidad de Corte (Icu)',
+    specColMarket: 'Mercados Clave',
+    specNote: '※ Las especificaciones están sujetas a la placa del producto y la ficha técnica de fábrica. Fichas completas (EN/ES) disponibles por WhatsApp o correo.',
+    faqTag: 'PREGUNTAS',
+    faqTitle: 'Preguntas Frecuentes',
+    faqDesc: 'Respuestas rápidas a sus preguntas más comunes',
+    casesTag: 'CASOS',
+    casesTitle: 'Casos de Éxito',
+    casesDesc: 'Experiencias de cooperación reales e historias de clientes de Sudamérica',
+    blogTag: 'Conocimiento',
+    blogTitle: 'Guías de Compra y Artículos Técnicos',
+    blogDesc: 'Artículos prácticos para compradores e ingenieros sudamericanos',
+    blogReadMore: 'Leer Más'
   },
 
   pt: {
@@ -339,7 +417,7 @@ const translations = {
     // Products
     productsTag: 'PRODUTOS',
     productsTitle: 'Disjuntores e Terminais',
-    productsDesc: '8 séries MCCB + MCB + terminais DIN para cobertura total',
+    productsDesc: '9 séries MCCB + 7 séries de terminais para cobertura total',
     terminalsTitle: 'Série de Terminais',
     terminalsDesc: 'Trilho DIN, cobre estanhado, IP65 — projetado para ambientes úmidos da América do Sul',
     // Applications
@@ -410,7 +488,33 @@ const translations = {
     productBtn: 'Consultar Agora',
     // Form subject
     formSubject: 'Consulta do site YQ DuOQuan',
-    formThanks: 'Consulta enviada. Entraremos em contato em breve!'
+    formThanks: 'Consulta enviada. Entraremos em contato em breve!',
+    // Blog / Spec / FAQ / Cases (NEW 2026-08-24)
+    navFAQ: 'FAQ',
+    navCases: 'Casos',
+    navBlog: 'Blog',
+    heroBadgeEXW: '📦 Termos EXW',
+    feature4: '🚀 Amostras em 7 dias úteis; pedidos grandes em 15-20 dias úteis',
+    specTag: 'ESPECIFICAÇÕES',
+    specTitle: 'Tabela Técnica da Linha Completa',
+    specDesc: 'Compare moldura, corrente nominal, capacidade de interrupção e mercados dos 9 modelos MCCB',
+    specColModel: 'Modelo',
+    specColFrame: 'Moldura (AF)',
+    specColCurrent: 'Corrente Nominal (In)',
+    specColPoles: 'Polos',
+    specColBreaking: 'Capacidade de Interrupção (Icu)',
+    specColMarket: 'Mercados-Chave',
+    specNote: '※ As especificações estão sujeitas à placa do produto e à ficha técnica de fábrica. Fichas completas (EN/ES) disponíveis via WhatsApp ou e-mail.',
+    faqTag: 'PERGUNTAS',
+    faqTitle: 'Perguntas Frequentes',
+    faqDesc: 'Respostas rápidas para suas dúvidas mais comuns',
+    casesTag: 'CASOS',
+    casesTitle: 'Casos de Clientes',
+    casesDesc: 'Experiências reais e histórias de clientes da América do Sul',
+    blogTag: 'Conhecimento',
+    blogTitle: 'Guias de Compra e Artigos Técnicos',
+    blogDesc: 'Artigos práticos para compradores e engenheiros sul-americanos',
+    blogReadMore: 'Ler Mais'
   }
 };
 
@@ -533,6 +637,269 @@ const knowledgeCards = [
       pt: 'Mesma norma UL, 30% mais barato que marcas locais. Mesma qualidade, melhor custo.'
     },
     tags: ['Price', 'UL', '30% Off']
+  }
+];
+
+// ==================== SPEC COMPARISON TABLE (NEW 2026-08-09) ====================
+const specTable = [
+  { model: 'NF63-CW',        frame: '—',     current: '63A',  poles: '3P', icu: 'Ue AC 800V / 690V',            market: { zh: '巴西・阿根廷・智利・哥伦比亚・秘鲁', en: 'Brazil·Argentina·Chile·Colombia·Peru', es: 'Brasil·Argentina·Chile·Colombia·Perú' } },
+  { model: 'HIGH CURRENT',   frame: '—',     current: '150A', poles: '3P', icu: { zh: '高分断型', en: 'High breaking', es: 'Alto corte' }, market: { zh: '巴西・智利・秘鲁・哥伦比亚', en: 'Brazil·Chile·Peru·Colombia', es: 'Brasil·Chile·Perú·Colombia' } },
+  { model: 'ABE 103b',       frame: '100AF', current: '63A',  poles: '3P', icu: '25kA@220/240V · 14kA@380V', market: { zh: '巴西 380V/60Hz', en: 'Brazil 380V/60Hz', es: 'Brasil 380V/60Hz' } },
+  { model: 'ABE 102b',       frame: '100AF', current: '100A', poles: '2P', icu: '25kA@AC220/240V · 5kA@DC250V', market: { zh: '光伏 / 直流系统', en: 'Solar PV / DC systems', es: 'Solar FV / sistemas CC' } },
+  { model: 'EZC100H ⭐',     frame: '100AF', current: '100A', poles: '3P', icu: '100kA@220V', market: { zh: '全南美旗舰款', en: 'Flagship for all South America', es: 'Estrella para toda Sudamérica' } },
+  { model: 'NF100-CS',       frame: '100AF', current: '100A', poles: '3P', icu: { zh: '高分断 IEC/BS', en: 'High breaking IEC/BS', es: 'Alto corte IEC/BS' }, market: { zh: '英制标准地区', en: 'BS-standard regions', es: 'Regiones norma BS' } },
+  { model: 'Compact NSX',    frame: '—',     current: { zh: '导轨安装', en: 'DIN rail', es: 'Riel DIN' }, poles: '—', icu: { zh: '住宅/商业配电', en: 'Residential/commercial', es: 'Residencial/comercial' }, market: { zh: '南美通用', en: 'South America general', es: 'Sudamérica general' } },
+  { model: 'Compact NSX CAUTION', frame: '—', current: { zh: '安全警示型', en: 'Safety warning type', es: 'Tipo advertencia' }, poles: '—', icu: { zh: '工业/矿山合规', en: 'Industrial/mining compliance', es: 'Cumplimiento industrial/minero' }, market: { zh: '矿山・高海拔项目', en: 'Mining · high-altitude projects', es: 'Minería · proyectos de altura' } },
+  { model: 'NF125-S',        frame: '125AF', current: '160A', poles: '3P', icu: { zh: '标准型塑壳', en: 'Standard MCCB', es: 'MCCB estándar' }, market: { zh: '巴西・智利・阿根廷・哥伦比亚', en: 'Brazil·Chile·Argentina·Colombia', es: 'Brasil·Chile·Argentina·Colombia' } }
+];
+
+// ==================== FAQ DATA (UPDATED 2026-08-09) ====================
+const faqData = [
+  {
+    q: { zh: '最小起订量（MOQ）是多少？', en: 'What is the Minimum Order Quantity (MOQ)?', es: '¿Cuál es la Cantidad Mínima de Pedido (MOQ)?' },
+    a: { zh: '我们的标准 MOQ 为 1 台（样品单），批发单建议 20 台起订，可混款。批量订单价格更优，欢迎咨询批量报价。', en: 'Our standard MOQ is 1 unit for samples. Wholesale orders start from 20 units with mixed models welcome. Bulk pricing is more competitive. Contact us for volume quotes.', es: 'Nuestra MOQ estándar es de 1 unidad para muestras. Pedidos al por mayor desde 20 unidades con modelos mixtos. Precios mejores para pedidos grandes. Contáctenos para cotizaciones por volumen.' }
+  },
+  {
+    q: { zh: '产品有哪些认证？', en: 'What certifications do your products have?', es: '¿Qué certificaciones tienen sus productos?' },
+    a: { zh: '我们的产品已通过 CCC（中国）、CE（欧盟）认证，符合 IEC 60947-2 和 JIS C8201 国际标准。根据目标市场，我们可提供相应认证文件。', en: 'Our products hold CCC (China) and CE (EU) certifications, compliant with IEC 60947-2 and JIS C8201. We can provide certification documents according to your target market requirements.', es: 'Nuestros productos tienen certificaciones CCC (China) y CE (UE), cumpliendo con IEC 60947-2 y JIS C8201. Podemos proporcionar documentos de certificación según los requisitos de su mercado.' }
+  },
+  {
+    q: { zh: '支持 OEM/ODM 定制吗？', en: 'Do you support OEM/ODM customization?', es: '¿Soporta OEM/ODM personalizado?' },
+    a: { zh: '是的，我们支持 OEM/ODM 定制，包括外壳印字、标签定制、品牌贴牌等。起订量 100 台起，定制周期约 15 个工作日。', en: 'Yes, we support OEM/ODM customization including housing printing, label customization, and brand OEM. MOQ starts from 100 units with approximately 15 working days lead time.', es: 'Sí, soportamos OEM/ODM personalizado incluyendo impresión de carcasa, etiquetas y marca OEM. MOQ desde 100 unidades con aproximadamente 15 días hábiles.' }
+  },
+  {
+    q: { zh: '交期多久？可以空运吗？', en: 'What is the lead time? Can you ship by air?', es: '¿Cuál es el plazo de entrega? ¿Pueden enviar por aire?' },
+    a: { zh: '样品 7 个工作日出货，大货 15-20 个工作日。我们支持海运、空运和快递。紧急订单可安排 DHL/FedEx 空运，运费到付。', en: 'Samples ship in 7 working days; bulk orders in 15-20 working days. We support sea freight, air freight and courier. Urgent orders can be arranged via DHL/FedEx with freight collect.', es: 'Muestras en 7 días hábiles; pedidos grandes en 15-20 días hábiles. Soportamos envío marítimo, aéreo y courier. Pedidos urgentes pueden enviarse por DHL/FedEx con flete por cobrar.' }
+  },
+  {
+    q: { zh: '付款方式是什么？', en: 'What are the payment terms?', es: '¿Cuáles son los términos de pago?' },
+    a: { zh: '样品和小单支持 T/T 或 PayPal。大单建议 T/T 30% 定金，余款出货前付清。我们也接受信用证（L/C）支付。', en: 'Samples and small orders: T/T or PayPal. Large orders: T/T 30% deposit, balance before shipment. Letter of Credit (L/C) is also accepted for large orders.', es: 'Muestras y pedidos pequeños: T/T o PayPal. Pedidos grandes: T/T 30% de depósito, saldo antes del envío. También aceptamos Carta de Crédito (L/C).' }
+  },
+  {
+    q: { zh: '如何确保产品适合南美市场？', en: 'How do you ensure products are suitable for South American markets?', es: '¿Cómo aseguran que los productos sean adecuados para Sudamérica?' },
+    a: { zh: '我们的产品覆盖南美主要电压体系（127/220/380V，50/60Hz），可适配巴西、阿根廷、智利、秘鲁、哥伦比亚等 10 个国家的主流配电标准。产品符合 IEC 标准，可对接当地认证。', en: "Our products cover South America's main voltage systems (127/220/380V, 50/60Hz), suitable for Brazil, Argentina, Chile, Peru, Colombia and 9 other countries. Products comply with IEC standards for local certification.", es: 'Nuestros productos cubren los principales sistemas de voltaje de Sudamérica (127/220/380V, 50/60Hz), adecuados para Brasil, Argentina, Chile, Perú, Colombia y 9 países más. Cumplen con normas IEC para certificación local.' }
+  },
+  {
+    q: { zh: '有产品目录和规格书（datasheet）吗？', en: 'Do you have a product catalog and datasheets?', es: '¿Tienen catálogo de productos y fichas técnicas?' },
+    a: { zh: '有的。我们有中英文产品目录 PDF，以及每款产品的规格书（英文/西班牙语）。WhatsApp 或邮件联系我们即可获取。', en: 'Yes. We have Chinese and English product catalog PDFs, plus datasheets for each product in English/Spanish. Contact us via WhatsApp or email to receive them.', es: 'Sí. Tenemos catálogos en PDF en chino e inglés, más fichas técnicas en inglés/español para cada producto. Contáctenos por WhatsApp o correo para recibirlos.' }
+  },
+  {
+    q: { zh: '可以参观工厂吗？', en: 'Can I visit your factory?', es: '¿Puedo visitar su fábrica?' },
+    a: { zh: '欢迎！如果您计划来中国，可以安排参观我们的工厂和仓库。请提前通过 WhatsApp 或邮件联系我们，以便我们做好接待准备。', en: 'Welcome! If you plan to visit China, we can arrange a factory and warehouse tour. Please contact us via WhatsApp or email in advance so we can prepare for your visit.', es: '¡Bienvenido! Si planea visitar China, podemos organizar una visita a la fábrica y almacén. Contáctenos por WhatsApp o correo con anticipación para preparar su visita.' }
+  },
+  {
+    q: { zh: '产品质保多久？售后如何处理？', en: 'What is the warranty period? How is after-sales handled?', es: '¿Cuál es el período de garantía? ¿Cómo se gestiona la posventa?' },
+    a: { zh: '所有产品提供 18 个月质保（自出货日起）。质保期内因产品质量问题导致的故障，我们免费提供替换件，随下一批订单一同发出。我们保留常用型号的备件库存，确保快速响应。', en: 'All products come with an 18-month warranty (from shipment date). For failures caused by quality issues within the warranty period, we provide free replacement parts shipped with your next order. We keep spare-part stock of common models to ensure fast response.', es: 'Todos los productos tienen 18 meses de garantía (desde la fecha de envío). Ante fallas por problemas de calidad dentro de la garantía, ofrecemos repuestos gratuitos enviados con su siguiente pedido. Mantenemos stock de repuestos de modelos comunes para una respuesta rápida.' }
+  },
+  {
+    q: { zh: '你们有 Facebook 或社媒渠道吗？如何联系更方便？', en: 'Do you have a Facebook or social media channel? What is the easiest way to reach you?', es: '¿Tienen Facebook o canal de redes sociales? ¿Cuál es la mejor forma de contactarlos?' },
+    a: { zh: '是的！我们已在 Facebook 建立南美市场自动化拓客网络，覆盖 16 个南美电气相关群组，每天定时更新产品内容和行业资讯。您也可以通过 WhatsApp（+86 156 6970 9703）或邮件（liujie@yqduoquan.cn）直接联系我们，回复更及时。', en: 'Yes! We have established a South American market automation outreach network on Facebook, covering 16 electrical groups across South America with daily content updates. You can also reach us directly via WhatsApp (+86 156 6970 9703) or email (liujie@yqduoquan.cn) for faster response.', es: '¡Sí! Hemos establecido una red de outreach automatizado en Facebook para el mercado sudamericano, cubriendo 16 grupos eléctricos en Sudamérica con actualizaciones diarias de contenido. También puede contactarnos directamente por WhatsApp (+86 156 6970 9703) o correo (liujie@yqduoquan.cn) para una respuesta más rápida.' }
+  },
+  {
+    q: { zh: '发了询盘多久能收到回复？哪种联系方式最快？', en: 'How fast will I get a reply? Which contact channel is fastest?', es: '¿Qué tan rápido recibiré respuesta? ¿Qué canal es más rápido?' },
+    a: { zh: '我们每个工作日早上固定检查询盘邮箱，邮件询盘一般 24 小时内回复（工作日）。如果您需要当天报价，<strong>强烈建议直接 WhatsApp（+86 156 6970 9703）</strong>，中国时间 09:00–22:00 基本即时回复，也方便直接发送产品图片、铭牌照和报价单。若您发邮件后 48 小时未收到回复，很可能是邮件被垃圾箱拦截，请改用 WhatsApp 联系我们。', en: 'We check our inquiry mailbox every working morning and normally reply to email inquiries within 24 hours (business days). If you need a same-day quote, <strong>we strongly recommend WhatsApp (+86 156 6970 9703)</strong> — we reply almost instantly between 09:00 and 22:00 China time, and it is the easiest way to receive product photos, nameplate images and quotations. If you have not heard back 48 hours after emailing, your message was most likely caught by a spam filter — please reach us on WhatsApp instead.', es: 'Revisamos nuestro buzón de consultas cada mañana laborable y normalmente respondemos los correos en 24 horas (días hábiles). Si necesita una cotización el mismo día, <strong>recomendamos WhatsApp (+86 156 6970 9703)</strong>: respondemos casi al instante entre las 09:00 y 22:00 hora de China, y es la forma más fácil de recibir fotos del producto, imágenes de placa y cotizaciones. Si tras 48 horas no recibe respuesta a su correo, probablemente fue filtrado como spam: contáctenos por WhatsApp.' }
+  },
+  {
+    q: { zh: '进口到南美需要多少关税？清关流程是怎样的？', en: 'What are the import tariffs to South America? What is the customs clearance process?', es: '¿Cuáles son los aranceles de importación a Sudamérica? ¿Cuál es el proceso de despacho aduanero?' },
+    a: { zh: '南美各国关税政策不同：巴西 MCCB 进口关税约 15-20%，需 INMETRO 认证；阿根廷约 14%；智利约 6%；秘鲁约 4%。我们可提供 <strong>形式发票（Proforma Invoice）</strong>、<strong>原产地证（CO）</strong> 和 <strong>装箱单（Packing List）</strong>，支持您顺利清关。建议提前确认目的地国的认证要求，我们将配合提供所需文件。', en: 'South American import tariffs vary by country: Brazil MCCB ~15-20% import duty, requires INMETRO certification; Argentina ~14%; Chile ~6%; Peru ~4%. We can provide <strong>Proforma Invoice</strong>, <strong>Certificate of Origin (CO)</strong> and <strong>Packing List</strong> to support your customs clearance. We recommend confirming destination country certification requirements in advance — we will provide all necessary documentation.', es: 'Los aranceles sudamericanos varían según el país: Brasil MCCB ~15-20% de arancel, requiere certificación INMETRO; Argentina ~14%; Chile ~6%; Perú ~4%. Podemos proporcionar <strong>Factura Proforma</strong>, <strong>Certificado de Origen (CO)</strong> y <strong>Lista de Empaque</strong> para respaldar su despacho aduanero. Recomendamos confirmar los requisitos de certificación del país de destino con anticipación — proporcionaremos toda la documentación necesaria.' }
+  },
+  {
+    q: { zh: '巴西市场的 INMETRO 认证是什么？产品需要取得该认证才能清关吗？', en: 'What is INMETRO certification for Brazil? Do products need it for customs clearance?', es: '¿Qué es la certificación INMETRO para Brasil? ¿Los productos la necesitan para el despacho aduanero?' },
+    a: { zh: '<strong>INMETRO</strong>（Instituto Nacional de Metrologia）是巴西国家计量、质量和技术研究院，进口电器产品通常需要通过其认证。实际操作中，<strong>大批量商业进口</strong>（如工程商/批发商集装箱进口）通常需要 INMETRO 证书才能清关；而<strong>小批量样品进口</strong>则可能通过形式发票＋原产地证方式清关（视海关官员判断）。我们的断路器产品符合 IEC 60947-2 国际标准，理论上可对接 INMETRO 认证流程。如您有批量进口巴西的计划，建议提前告知，我们将配合提供技术文件、测试报告和工厂资质，支持您申请或委托第三方认证机构（如 TüV、BV、TÜV SÜD）完成 INMETRO 认证。', en: '<strong>INMETRO</strong> (Instituto Nacional de Metrologia) is Brazil\'s National Institute of Metrology, Quality and Technology. Imported electrical products typically require INMETRO certification. In practice, <strong>large-scale commercial imports</strong> (container shipments by contractors/wholesalers) usually need INMETRO certification for customs clearance, while <strong>small sample shipments</strong> may clear with a Proforma Invoice + Certificate of Origin (depending on customs officer discretion). Our circuit breakers comply with IEC 60947-2 international standard, which can serve as the technical basis for INMETRO certification. If you plan to import to Brazil in bulk, please inform us in advance — we will provide technical documents, test reports and factory qualifications to support your INMETRO application through third-party certification bodies (e.g. TüV, BV, TÜV SÜD).', es: '<strong>INMETRO</strong> (Instituto Nacional de Metrologia) es el Instituto Nacional de Metrología, Calidad y Tecnología de Brasil. Los productos eléctricos importados típicamente requieren certificación INMETRO. En la práctica, las <strong>importaciones comerciales a gran escala</strong> (envíos de contenedores por contratistas/mayoristas) generalmente necesitan certificación INMETRO para el despacho aduanero, mientras que los <strong>envíos pequeños de muestras</strong> pueden despacharse con Factura Proforma + Certificado de Origen (según criterio del oficial de aduanas). Nuestros disyuntores cumplen con la norma internacional IEC 60947-2, que puede servir como base técnica para la certificación INMETRO. Si planea importar a Brasil en volumen, infórmenos con anticipación — proporcionaremos documentos técnicos, informes de pruebas y calificaciones de fábrica para respaldar su solicitud de certificación INMETRO a través de organismos de certificación terceros (p. ej. TüV, BV, TÜV SÜD).' }
+  },
+  {
+    q: { zh: '巴西市场进口 MCCB 需要哪些认证和资质？', en: 'What certifications and qualifications are required to import MCCBs into Brazil?', es: '¿Qué certificaciones y cualificaciones se necesitan para importar MCCBs a Brasil?' },
+    a: { zh: '巴西市场对电气产品的合规要求较为严格，进口 MCCB 主要涉及以下认证体系：\n\n**1. INMETRO 认证**\n巴西官方强制认证，通过 INMETRO 认可实验室测试后颁发证书，涵盖安全、性能、EMC 等方面。大型商业进口几乎必需。\n\n**2. ABNT 标准符合性**\n巴西国家标准（NBR）通常等同或参考 IEC 标准，MCCB 产品符合 IEC 60947-2 即可作为技术依据。\n\n**3. 我们的资质支持**\n我们可提供：CCC/ CE 证书、IEC 60947-2 测试报告、产品规格书（英文/西班牙语）、工厂资质文件，支持您委托 TüV、BV、DNV 等国际认证机构完成 INMETRO 认证。\n\n**4. 建议流程**\n确认进口量级（样品 vs 集装箱）→ 评估是否需要 INMETRO → 联系我们获取技术文件 → 委托第三方机构申请认证 → 完成清关。', en: 'Brazil has strict compliance requirements for electrical products. Importing MCCBs mainly involves the following certification systems:\n\n**1. INMETRO Certification**\nBrazil\'s mandatory certification through INMETRO-accredited labs, covering safety, performance and EMC. Almost essential for large commercial imports.\n\n**2. ABNT Standard Compliance**\nBrazilian national standards (NBR) are typically equivalent to or reference IEC standards — products compliant with IEC 60947-2 can serve as technical basis.\n\n**3. Our Credentials**\nWe can provide: CCC/CE certificates, IEC 60947-2 test reports, product datasheets (EN/ES), and factory qualification documents to support your INMETRO application through international certification bodies such as TüV, BV, or DNV.\n\n**4. Recommended Process**\nConfirm import scale (sample vs container) → Assess INMETRO requirement → Contact us for technical documents → Commission third-party certification → Complete customs clearance.', es: 'Brasil tiene requisitos estrictos de cumplimiento para productos eléctricos. Importar MCCBs implica principalmente los siguientes sistemas de certificación:\n\n**1. Certificación INMETRO**\nCertificación obligatoria de Brasil a través de laboratorios acreditados por INMETRO, que cubre seguridad, rendimiento y EMC. Casi esencial para importaciones comerciales a gran escala.\n\n**2. Cumplimiento de Norma ABNT**\nLas normas nacionales brasileñas (NBR) suelen ser equivalentes o hacer referencia a normas IEC — los productos que cumplen con IEC 60947-2 pueden servir como base técnica.\n\n**3. Nuestras Credenciales**\nPodemos proporcionar: certificados CCC/CE, informes de pruebas IEC 60947-2, fichas técnicas de productos (EN/ES) y documentos de calificación de fábrica para respaldar su solicitud de certificación INMETRO a través de organismos de certificación internacionales como TüV, BV o DNV.\n\n**4. Proceso Recomendado**\nConfirmar escala de importación (muestra vs contenedor) → Evaluar requisito INMETRO → Contactarnos para documentos técnicos → Contratar certificación de terceros → Completar despacho aduanero.' }
+  }
+];
+
+// ==================== CUSTOMER CASES DATA (NEW) ====================
+const customerCases = [
+  {
+    flag: '🇵🇪',
+    country: { zh: '秘鲁', en: 'Peru', es: 'Perú' },
+    company: 'PROMELSA',
+    companyFull: { zh: 'PROMELSA 电气分销商', en: 'PROMELSA Electrical Distributor', es: 'PROMELSA Distribuidora Eléctrica' },
+    story: {
+      zh: '向 PROMELSA 发送了英文开发信和产品目录 PDF，对方官网有完整电工产品线，已收到回复，正在洽谈 NF63-CW 系列报价。',
+      en: 'Sent English sales email and product catalog PDF to PROMELSA. Their website shows a complete electrical product line. Reply received, currently negotiating NF63-CW series pricing.',
+      es: 'Enviamos correo de ventas en inglés y catálogo PDF a PROMELSA. Su web muestra una línea completa de productos eléctricos. Respuesta recibida, negociando precios de la serie NF63-CW.'
+    },
+    product: { zh: '主打产品', en: 'Key Product', es: 'Producto Principal' },
+    productName: 'NF63-CW 3P 63A',
+    status: { zh: '🔄 洽谈中', en: '🔄 In Negotiation', es: '🔄 En Negociación' }
+  },
+  {
+    flag: '🇦🇷',
+    country: { zh: '阿根廷', en: 'Argentina', es: 'Argentina' },
+    company: 'Puente Montajes',
+    companyFull: { zh: 'Puente Montajes 工程商', en: 'Puente Montajes Engineering Contractor', es: 'Puente Montajes Contratista de Ingeniería' },
+    story: {
+      zh: '专注阿根廷市场的华商工程商，介绍了美标 MCB 和接线端子产品，对方正在评估适合当地项目的规格型号。',
+      en: 'Chinese-Australian engineering contractor focused on Argentina market. Introduced US-standard MCBs and terminal connectors. Customer evaluating specifications suitable for local projects.',
+      es: 'Contratista de ingeniería con enfoque en el mercado argentino. Presentamos MCBs de estándar estadounidense y conectores de terminales. Cliente evaluando especificaciones para proyectos locales.'
+    },
+    product: { zh: '主打产品', en: 'Key Product', es: 'Producto Principal' },
+    productName: 'ABE 103b + 接线端子',
+    status: { zh: '🔄 评估中', en: '🔄 Evaluating', es: '🔄 En Evaluación' }
+  },
+  {
+    flag: '🇬🇾',
+    country: { zh: '圭亚那', en: 'Guyana', es: 'Guyana' },
+    company: "Prem's Electrical",
+    companyFull: { zh: "Prem's Electrical 全国最大电气分销商", en: "Prem's Electrical - Largest Electrical Distributor in Guyana", es: "Prem's Electrical - Mayor Distribuidor Eléctrico de Guyana" },
+    story: {
+      zh: "圭亚那全国最大电气分销商，重点推荐了断路器产品线。华裔背景客户，沟通顺畅，已建立长期合作意向。",
+      en: "Guyana's largest electrical distributor. Focused on circuit breaker product line. Chinese-heritage client with smooth communication. Long-term cooperation intent established.",
+      es: "Mayor distribuidor eléctrico de Guyana. Enfocado en línea de disyuntores. Cliente de herencia china, comunicación fluida. Establecida intención de cooperación a largo plazo."
+    },
+    product: { zh: '主打产品', en: 'Key Product', es: 'Producto Principal' },
+    productName: 'HIGH CURRENT 3P 150A',
+    status: { zh: '🤝 合作意向', en: '🤝 Cooperation Intent', es: '🤝 Intención de Cooperación' }
+  },
+  {
+    flag: '🇨🇴',
+    country: { zh: '哥伦比亚', en: 'Colombia', es: 'Colombia' },
+    company: 'Melexa',
+    companyFull: { zh: 'Melexa 电气进口商', en: 'Melexa Electrical Importer', es: 'Melexa Importador Eléctrico' },
+    story: {
+      zh: '已向 Melexa 发送西班牙语开发信，并提供了 EXW 报价单。目前等待对方对 EZC100H 旗舰款高压分断断路器的反馈。',
+      en: 'Sent Spanish-language sales email to Melexa with EXW quote attached. Awaiting feedback on the EZC100H flagship high-breaking circuit breaker.',
+      es: 'Enviado correo en español a Melexa con cotización EXW adjunta. Esperando comentarios sobre el disyuntor estrella EZC100H de alto corte.'
+    },
+    product: { zh: '主打产品', en: 'Key Product', es: 'Producto Principal' },
+    productName: 'EZC100H 3P 100A ⭐ 旗舰',
+    status: { zh: '📋 等待回复', en: '📋 Awaiting Reply', es: '📋 Esperando Respuesta' }
+  },
+  {
+    flag: '🇧🇷',
+    country: { zh: '巴西', en: 'Brazil', es: 'Brasil' },
+    company: 'EletroFort',
+    companyFull: { zh: 'EletroFort 电气批发商', en: 'EletroFort Electrical Wholesaler', es: 'EletroFort Mayorista Eléctrico' },
+    story: {
+      zh: '巴西圣保罗大型电气批发商，通过 Facebook 自动化开发信联系，已发送 NF125-S 和 EZC100H 产品目录，洽谈中。',
+      en: 'Large electrical wholesaler in São Paulo, Brazil. Contacted via Facebook automated outreach. Catalog for NF125-S and EZC100H sent. Currently in negotiation.',
+      es: 'Mayorista eléctrico a gran escala en São Paulo, Brasil. Contactado a través de outreach automatizado por Facebook. Catálogo de NF125-S y EZC100H enviado. En negociación.'
+    },
+    product: { zh: '主打产品', en: 'Key Product', es: 'Producto Principal' },
+    productName: 'NF125-S 3P 160A',
+    status: { zh: '📋 洽谈中', en: '📋 In Negotiation', es: '📋 En Negociación' }
+  }
+];
+
+// ==================== BLOG DATA (NEW 2026-08-24) ====================
+const blogData = [
+  {
+    icon: '📐',
+    title: {
+      zh: '如何正确选型 MCCB：框架、电流与分断能力',
+      en: 'How to Choose the Right MCCB: Frame Size, Current Rating & Breaking Capacity',
+      es: 'Cómo Elegir el MCCB Correcto: Marco, Corriente y Capacidad de Corte'
+    },
+    desc: {
+      zh: '采购经理必读的四参数选型法，附南美电压速查表。',
+      en: 'A four-parameter selection method for buyers, with a South America voltage reference.',
+      es: 'Método de selección de cuatro parámetros, con referencia de voltaje sudamericana.'
+    },
+    url: 'blog/mccb-selection-guide.html'
+  },
+  {
+    icon: '⚖️',
+    title: {
+      zh: 'MCCB 和 MCB 的区别：完整对比',
+      en: 'MCCB vs MCB: What\'s the Difference? A Complete Comparison',
+      es: 'MCCB vs MCB: ¿Cuál es la Diferencia? Comparación Completa'
+    },
+    desc: {
+      zh: '额定电流、分断能力、脱扣曲线逐项对比，选对不花冤枉钱。',
+      en: 'Rated current, breaking capacity and trip curves compared side by side.',
+      es: 'Corriente nominal, capacidad de corte y curvas de disparo comparadas.'
+    },
+    url: 'blog/mccb-vs-mcb.html'
+  },
+  {
+    icon: '🇧🇷',
+    title: {
+      zh: '巴西 INMETRO 认证完整进口指南',
+      en: 'Brazil INMETRO Certification for Circuit Breakers: Complete Import Guide',
+      es: 'Certificación INMETRO de Brasil: Guía Completa de Importación'
+    },
+    desc: {
+      zh: '什么是 INMETRO、何时需要、关税多少、认证流程五步搞定。',
+      en: 'What INMETRO is, when it is required, tariffs, and the 5-step certification process.',
+      es: 'Qué es INMETRO, cuándo se requiere, aranceles y el proceso de 5 pasos.'
+    },
+    url: 'blog/brazil-inmetro-certification.html'
+  },
+  {
+    icon: '🗺️',
+    title: {
+      zh: '南美各国电压与频率标准速查',
+      en: 'South America Voltage & Frequency Standards Guide (127/220/380V)',
+      es: 'Guía de Estándares de Voltaje y Frecuencia de Sudamérica (127/220/380V)'
+    },
+    desc: {
+      zh: '10 国电压/频率一表速查，避免选错频率的断路器。',
+      en: 'Voltage and frequency for 10 countries in one table, to avoid the wrong frequency.',
+      es: 'Voltaje y frecuencia de 10 países en una tabla, para evitar la frecuencia equivocada.'
+    },
+    url: 'blog/south-america-voltage-standards.html'
+  },
+  {
+    icon: '⚡',
+    title: {
+      zh: 'MCCB 分断能力（Icu）科普',
+      en: 'MCCB Breaking Capacity (Icu) Explained: Why It Matters',
+      es: 'Capacidad de Corte (Icu) del MCCB Explicada: Por Qué Importa'
+    },
+    desc: {
+      zh: 'Icu 与 Ics 的区别，按应用场景选对 kA 等级避免断路器失效。',
+      en: 'Icu vs Ics, and how to pick the right kA rating by application.',
+      es: 'Icu vs Ics, y cómo elegir la clasificación kA correcta por aplicación.'
+    },
+    url: 'blog/mccb-breaking-capacity-icu.html'
+  },
+  {
+    icon: '🚢',
+    title: {
+      zh: 'EXW vs FOB 贸易术语：南美进口商必读',
+      en: 'EXW vs FOB Incoterms: What South American Buyers Need to Know',
+      es: 'EXW vs FOB: Lo que los Importadores Sudamericanos Deben Saber'
+    },
+    desc: {
+      zh: '成本、风险、责任逐项对比，选对贸易条款省下整柜运费。',
+      en: 'Cost, risk and responsibility compared — choose the right Incoterm and save on freight.',
+      es: 'Costo, riesgo y responsabilidad comparados — elija el Incoterm correcto y ahorre en flete.'
+    },
+    url: 'blog/exw-vs-fob-incoterms.html'
+  },
+  {
+    icon: '⚠️',
+    title: {
+      zh: 'MCCB 选型 7 大常见错误（及避坑方法）',
+      en: '7 Common MCCB Selection Mistakes (And How to Avoid Them)',
+      es: '7 Errores Comunes al Elegir MCCB (y Cómo Evitarlos)'
+    },
+    desc: {
+      zh: '分断能力不足、框架选错、忽视频率……逐个避坑。',
+      en: 'Undersized breaking capacity, wrong frame size, ignoring frequency — avoid each one.',
+      es: 'Capacidad de corte insuficiente, marco incorrecto, ignorar la frecuencia — evite cada uno.'
+    },
+    url: 'blog/mccb-selection-mistakes.html'
+  },
+  {
+    icon: '☀️',
+    title: {
+      zh: '光伏直流断路器：如何为光伏系统选对 MCCB',
+      en: 'DC Circuit Breakers for Solar: Choosing the Right MCCB for PV Systems',
+      es: 'Interruptores DC para Solar: Cómo Elegir el MCCB Correcto para Sistemas FV'
+    },
+    desc: {
+      zh: '直流与交流分断的区别，光伏汇流箱/电池保护的选型要点。',
+      en: 'AC vs DC interruption, and how to spec the right breaker for combiner boxes and batteries.',
+      es: 'Interrupción AC vs DC, y cómo especificar el interruptor correcto para cajas y baterías.'
+    },
+    url: 'blog/dc-circuit-breaker-solar.html'
   }
 ];
 
@@ -808,6 +1175,45 @@ const products = [
     ],
     specsPt: ['Aspecto: Carcaça cinza + faixa vermelha de ATENÇÃO', 'Placa: Etiqueta verde de parâmetros', 'Montagem: Trilho DIN / parafuso', 'Aplicações: Industrial, mineração, construção, grande altitude'],
     tags: ['Safety', 'Industrial', 'Mining', 'CAUTION'],
+    badge: ''
+  },
+  {
+    id: 'NF125-S',
+    image: 'assets/page_9.png',
+    optimized: 'assets/optimized/page_9.jpg',
+    name: 'NF125-S 3P · 160A',
+    nameEn: 'NF125-S 3P · 160A',
+    nameEs: 'NF125-S 3P · 160A',
+    namePt: 'NF125-S 3P · 160A',
+    subtitle: '标准塑壳断路器 · 125AF',
+    subtitleEn: 'Standard MCCB · 125AF',
+    subtitleEs: 'MCCB Estándar · 125AF',
+    subtitlePt: 'MCCB Padrão · 125AF',
+    specs: [
+      '框架等级(AF): 125AF / 160A',
+      '极数: 3P 三极',
+      '安装方式: 导轨 / 螺栓安装',
+      '目标市场: 巴西/智利/阿根廷/哥伦比亚'
+    ],
+    specsEn: [
+      'Frame size (AF): 125AF / 160A',
+      'Poles: 3P',
+      'Mounting: DIN rail / bolt',
+      'Target markets: Brazil/Chile/Argentina/Colombia'
+    ],
+    specsEs: [
+      'Tamaño de marco (AF): 125AF / 160A',
+      'Polos: 3P',
+      'Montaje: Riel DIN / perno',
+      'Mercados objetivo: Brasil/Chile/Argentina/Colombia'
+    ],
+    specsPt: [
+      'Tamanho de moldura (AF): 125AF / 160A',
+      'Polos: 3P',
+      'Montagem: Trilho DIN / parafuso',
+      'Mercados-alvo: Brasil/Chile/Argentina/Colômbia'
+    ],
+    tags: ['3P', '160A', '125AF', 'Standard'],
     badge: ''
   },
 
@@ -1152,6 +1558,107 @@ function renderKnowledgeCards() {
   `).join('');
 }
 
+// ==================== RENDER FAQ (NEW 2026-08-24) ====================
+function renderFAQ() {
+  const list = document.getElementById('faqList');
+  if (!list) return;
+  list.innerHTML = faqData.map((faq, i) => `
+    <div class="faq-item">
+      <button class="faq-question" aria-expanded="false" id="faq-q-${i}">
+        <span class="faq-q-text">${tr(faq.q)}</span>
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer" id="faq-a-${i}">
+        <p>${tr(faq.a)}</p>
+      </div>
+    </div>
+  `).join('');
+
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-question').forEach(b => {
+        b.setAttribute('aria-expanded', 'false');
+        b.querySelector('.faq-icon').textContent = '+';
+      });
+      document.querySelectorAll('.faq-answer').forEach(a => a.classList.remove('open'));
+      if (!expanded) {
+        btn.setAttribute('aria-expanded', 'true');
+        btn.querySelector('.faq-icon').textContent = '−';
+        const answerId = btn.id.replace('faq-q-', 'faq-a-');
+        document.getElementById(answerId).classList.add('open');
+      }
+    });
+  });
+}
+
+// ==================== RENDER CUSTOMER CASES (NEW 2026-08-24) ====================
+function renderCases() {
+  const grid = document.getElementById('casesGrid');
+  if (!grid) return;
+  grid.innerHTML = customerCases.map(c => `
+    <div class="case-card">
+      <div class="case-header">
+        <span class="case-flag">${c.flag}</span>
+        <div>
+          <h3 class="case-company">${c.company}</h3>
+          <span class="case-country">${tr(c.country)}</span>
+        </div>
+        <span class="case-status">${tr(c.status)}</span>
+      </div>
+      <p class="case-story">${tr(c.story)}</p>
+      <div class="case-product">
+        <strong>${tr(c.product)}:</strong>
+        <span>${c.productName}</span>
+      </div>
+    </div>
+  `).join('');
+}
+
+// ==================== RENDER BLOG (NEW 2026-08-24) ====================
+function renderBlog() {
+  const grid = document.getElementById('blogGrid');
+  if (!grid) return;
+  grid.innerHTML = blogData.map(b => `
+    <a class="blog-card" href="${b.url}">
+      <span class="blog-card-icon">${b.icon}</span>
+      <h4 class="blog-card-title">${tr(b.title)}</h4>
+      <p class="blog-card-desc">${tr(b.desc)}</p>
+      <span class="blog-card-link">${translations[currentLang].blogReadMore} →</span>
+    </a>
+  `).join('');
+}
+
+// ==================== RENDER SPEC TABLE (NEW 2026-08-09) ====================
+function tr(v) {
+  return (v && typeof v === 'object') ? (v[currentLang] || v.es || v.en || v.zh) : v;
+}
+
+function renderSpecTable() {
+  const body = document.getElementById('specTableBody');
+  if (!body) return;
+  const t = translations[currentLang];
+  const head = document.getElementById('specTableHead');
+  if (head) {
+    head.innerHTML = `<tr>
+      <th>${t.specColModel}</th>
+      <th>${t.specColFrame}</th>
+      <th>${t.specColCurrent}</th>
+      <th>${t.specColPoles}</th>
+      <th>${t.specColBreaking}</th>
+      <th>${t.specColMarket}</th>
+    </tr>`;
+  }
+  body.innerHTML = specTable.map(r => `<tr>
+      <td data-label="${t.specColModel}"><strong>${tr(r.model)}</strong></td>
+      <td data-label="${t.specColFrame}">${tr(r.frame)}</td>
+      <td data-label="${t.specColCurrent}">${tr(r.current)}</td>
+      <td data-label="${t.specColPoles}">${tr(r.poles)}</td>
+      <td data-label="${t.specColBreaking}">${tr(r.icu)}</td>
+      <td data-label="${t.specColMarket}">${tr(r.market)}</td>
+    </tr>`).join('');
+}
+
 // ==================== LANGUAGE SWITCHING ====================
 function updateLanguage(lang) {
   currentLang = lang;
@@ -1182,8 +1689,12 @@ function updateLanguage(lang) {
 
   // Re-render dynamic content
   renderProducts();
+  renderSpecTable();
+  renderFAQ();
+  renderCases();
   renderVideoScripts();
   renderKnowledgeCards();
+  renderBlog();
 }
 
 // ==================== LIGHTBOX ====================
