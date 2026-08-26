@@ -5,7 +5,6 @@
  * Features:
  * - Quadilingual language switching via translations object
  * - Product cards with lightbox
- * - Marketing content section (video scripts, knowledge cards, CTA)
  * - Market coverage table
  * - Inquiry form with mailto
  * - Mobile responsive menu
@@ -17,7 +16,6 @@ const translations = {
     // Navigation
     navProducts: '产品系列',
     navApplications: '应用场景',
-    navContent: '营销内容',
     navMarkets: '市场覆盖',
     navContact: '联系我们',
     // Hero
@@ -58,17 +56,6 @@ const translations = {
     appCommercialDesc: '购物中心、超市、餐厅及办公楼配电',
     appResidential: '住宅',
     appResidentialDesc: '住宅小区集中电表箱及住宅配电箱',
-    // Marketing Content
-    contentTag: '营销内容',
-    contentTitle: '营销内容',
-    contentDesc: '精选短视频脚本、产品知识科普与行动号召',
-    videoScriptsTitle: '短视频脚本精选',
-    videoScriptsDesc: '6条精选TikTok脚本，展示产品实力与工厂实况',
-    knowledgeTitle: '产品知识科普',
-    knowledgeDesc: '用简单易懂的方式了解电气保护知识',
-    ctaTitle: '想要获取完整产品目录？',
-    ctaText: '私信 \'PRICE\' 获取我们的产品目录和报价',
-    ctaBtn: '立即联系',
     // Markets
     marketsTag: '市场覆盖',
     marketsTitle: '南美市场适配',
@@ -143,7 +130,6 @@ const translations = {
     // Navigation
     navProducts: 'Products',
     navApplications: 'Applications',
-    navContent: 'Marketing',
     navMarkets: 'Markets',
     navContact: 'Contact',
     // Hero
@@ -184,17 +170,6 @@ const translations = {
     appCommercialDesc: 'Power distribution for malls, supermarkets, restaurants and offices',
     appResidential: 'Residential',
     appResidentialDesc: 'Residential meter boxes and home distribution panels',
-    // Marketing Content
-    contentTag: 'MARKETING',
-    contentTitle: 'Marketing Content',
-    contentDesc: 'Featured video scripts, product knowledge and call to action',
-    videoScriptsTitle: 'Featured Video Scripts',
-    videoScriptsDesc: '6 selected TikTok scripts showcasing product strength and factory reality',
-    knowledgeTitle: 'Product Knowledge',
-    knowledgeDesc: 'Understand electrical protection in a simple, easy way',
-    ctaTitle: 'Want our full product catalog?',
-    ctaText: 'DM \'PRICE\' for our catalog and pricing',
-    ctaBtn: 'Contact Now',
     // Markets
     marketsTag: 'MARKETS',
     marketsTitle: 'South America Coverage',
@@ -269,7 +244,6 @@ const translations = {
     // Navigation - Spanish for South American B2B clients
     navProducts: 'Productos',
     navApplications: 'Aplicaciones',
-    navContent: 'Marketing',
     navMarkets: 'Mercados',
     navContact: 'Contacto',
     // Hero
@@ -310,17 +284,6 @@ const translations = {
     appCommercialDesc: 'Distribución para centros comerciales, supermercados, restaurantes y oficinas',
     appResidential: 'Residencial',
     appResidentialDesc: 'Cajas de medidores residenciales y paneles de distribución domésticos',
-    // Marketing Content
-    contentTag: 'MARKETING',
-    contentTitle: 'Contenido de Marketing',
-    contentDesc: 'Guiones de video destacados, conocimiento de productos y llamado a la acción',
-    videoScriptsTitle: 'Guiones de Video Destacados',
-    videoScriptsDesc: '6 guiones seleccionados de TikTok mostrando la fuerza del producto y la realidad de la fábrica',
-    knowledgeTitle: 'Conocimiento de Productos',
-    knowledgeDesc: 'Comprenda la protección eléctrica de forma sencilla',
-    ctaTitle: '¿Quiere nuestro catálogo completo?',
-    ctaText: 'Envía \'CATÁLOGO\' al DM para nuestro catálogo y precios',
-    ctaBtn: 'Contactar Ahora',
     // Markets
     marketsTag: 'MERCADOS',
     marketsTitle: 'Cobertura Sudamericana',
@@ -395,7 +358,6 @@ const translations = {
     // Navigation
     navProducts: 'Produtos',
     navApplications: 'Aplicações',
-    navContent: 'Marketing',
     navMarkets: 'Mercados',
     navContact: 'Contato',
     // Hero
@@ -436,17 +398,6 @@ const translations = {
     appCommercialDesc: 'Distribuição para shoppings, supermercados, restaurantes e escritórios',
     appResidential: 'Residencial',
     appResidentialDesc: 'Caixas de medidores residenciais e painéis de distribuição domésticos',
-    // Marketing Content
-    contentTag: 'MARKETING',
-    contentTitle: 'Conteúdo de Marketing',
-    contentDesc: 'Roteiros de vídeo destacados, conhecimento de produtos e chamada para ação',
-    videoScriptsTitle: 'Roteiros de Vídeo Destacados',
-    videoScriptsDesc: '6 roteiros selecionados do TikTok mostrando a força do produto e a realidade da fábrica',
-    knowledgeTitle: 'Conhecimento de Produtos',
-    knowledgeDesc: 'Entenda a proteção elétrica de forma simples',
-    ctaTitle: 'Quer nosso catálogo completo?',
-    ctaText: 'Envie \'CATÁLOGO\' no DM para nosso catálogo e preços',
-    ctaBtn: 'Contatar Agora',
     // Markets
     marketsTag: 'MERCADOS',
     marketsTitle: 'Cobertura Sul-Americana',
@@ -517,128 +468,6 @@ const translations = {
     blogReadMore: 'Ler Mais'
   }
 };
-
-// ==================== VIDEO SCRIPTS DATA ====================
-const videoScripts = [
-  {
-    icon: '⚡',
-    title: { zh: 'MCB暴力短路测试', en: 'MCB Brutal Short Circuit Test', es: 'Prueba Brutal de Cortocircuito MCB' , pt: 'Teste Brutal de Curto-Circuito MCB'},
-    desc: {
-      zh: '全程短路测试——我们的MCB在2毫秒内跳闸，测试后依然正常工作。',
-      en: 'Full short circuit test — our MCB trips in 2 milliseconds. Still working.',
-      es: 'Prueba completa de cortocircuito — nuestro MCB se dispara en 2 milisegundos. Sigue funcionando.',
-      pt: 'Teste completo de curto-circuito — nosso MCB desarma em 2 milissegundos. Ainda funciona.'
-    },
-    tags: ['MCB', 'Test', 'UL']
-  },
-  {
-    icon: '🏭',
-    title: { zh: '工厂产线实拍', en: 'Factory Production Line', es: 'Línea de Producción de Fábrica' , pt: 'Linha de Produção da Fábrica'},
-    desc: {
-      zh: '8年为全球制造MCB。UL认证，每件产品都经过测试。',
-      en: '8 years making MCBs for the world. UL certified, every piece tested.',
-      es: '8 años fabricando MCBs para el mundo. Certificado UL, cada pieza probada.',
-      pt: '8 anos fabricando MCBs para o mundo. Certificado UL, cada peça testada.'
-    },
-    tags: ['Factory', 'UL', '8 Years']
-  },
-  {
-    icon: '📊',
-    title: { zh: 'B/C/D曲线3秒选对', en: 'B/C/D Curve: Choose in 3 Seconds', es: 'Curva B/C/D: Elige en 3 Segundos' , pt: 'Curva B/C/D: Escolha em 3 Segundos'},
-    desc: {
-      zh: 'B用于家庭，C用于工厂，D用于电机。收藏保存！',
-      en: 'B for home, C for factory, D for motors. Save this!',
-      es: 'B para casa, C para fábrica, D para motores. ¡Guarda esto!',
-      pt: 'B para casa, C para fábrica, D para motores. Salve isso!'
-    },
-    tags: ['B/C/D', 'Guide', 'Tips']
-  },
-  {
-    icon: '🌐',
-    title: { zh: '美标MCB vs 欧标MCB', en: 'US Standard vs European Standard MCB', es: 'MCB Estándar EE.UU. vs Estándar Europeo' , pt: 'MCB Padrão EUA vs Padrão Europeu'},
-    desc: {
-      zh: '美标和欧标不可互换使用。',
-      en: 'US standard and European standard are NOT interchangeable.',
-      es: 'El estándar estadounidense y el europeo NO son intercambiables.',
-      pt: 'Padrão americano e europeu NÃO são intercambiáveis.'
-    },
-    tags: ['US', 'EU', 'Comparison']
-  },
-  {
-    icon: '🔍',
-    title: { zh: 'MCB为什么会跳闸？5个原因', en: 'Why Does an MCB Trip? 5 Reasons', es: '¿Por Qué se Dispara un MCB? 5 Razones' , pt: 'Por Que o MCB Desarma? 5 Razões'},
-    desc: {
-      zh: '过载、短路、过热、线路老化、断路器故障。',
-      en: 'Overload, short circuit, overheating, aging wires, faulty breaker.',
-      es: 'Sobrecarga, cortocircuito, sobrecalentamiento, cables envejecidos, disyuntor defectuoso.',
-      pt: 'Sobrecarga, curto-circuito, superaquecimento, fios envelhecidos, disjuntor com defeito.'
-    },
-    tags: ['MCB', 'Tips', '5 Reasons']
-  },
-  {
-    icon: '💰',
-    title: { zh: '20元 vs 200元MCB拆解对比', en: '¥20 vs ¥200 MCB Teardown', es: 'Despiece: MCB de ¥20 vs ¥200' , pt: 'Desmontagem: MCB de ¥20 vs ¥200'},
-    desc: {
-      zh: '外观相同，标签相同，里面是什么？我们只卖好的那个。',
-      en: 'Same look. Same label. What\'s inside? We only sell the good one.',
-      es: 'Mismo aspecto. Misma etiqueta. ¿Qué hay dentro? Solo vendemos el bueno.',
-      pt: 'Mesma aparência. Mesmo rótulo. O que tem dentro? Só vendemos o bom.'
-    },
-    tags: ['Teardown', 'Quality', 'Comparison']
-  }
-];
-
-// ==================== KNOWLEDGE CARDS DATA ====================
-const knowledgeCards = [
-  {
-    icon: '🛡',
-    title: {
-      zh: '9种电气保护设备一句话搞懂',
-      en: '9 Electrical Protection Devices in One Sentence',
-      es: '9 Dispositivos de Protección Eléctrica en Una Frase',
-      pt: '9 Dispositivos de Proteção Elétrica em Uma Frase'
-    },
-    desc: {
-      zh: 'MCB=保护电线 / RCCB=保护人 / RCBO=两者都保护。一目了然，快速选型。',
-      en: 'MCB=Wire / RCCB=Human / RCBO=Both. Clear at a glance, fast selection.',
-      es: 'MCB=Cable / RCCB=Persona / RCBO=Ambos. Claro de un vistazo, selección rápida.',
-      pt: 'MCB=Cabo / RCCB=Pessoa / RCBO=Ambos. Claro num relance, seleção rápida.'
-    },
-    tags: ['MCB', 'RCCB', 'RCBO']
-  },
-  {
-    icon: '🧪',
-    title: {
-      zh: '端子盐水浸泡测试',
-      en: 'Terminal Salt Water Soak Test',
-      es: 'Prueba de Inmersión en Agua Salada',
-      pt: 'Teste de Imersão em Água Salada'
-    },
-    desc: {
-      zh: '镀锡纯铜 vs 裸铜端子，抗腐蚀性能对比。镀锡纯铜更适合南美湿热气候。',
-      en: 'Tinned pure copper vs bare copper terminals, corrosion resistance comparison. Tinned copper is better suited for South America\'s humid climate.',
-      es: 'Cobre puro estañado vs terminales de cobre desnudo, comparación de resistencia a la corrosión. El cobre estañado es más adecuado para el clima húmedo de Sudamérica.',
-      pt: 'Cobre puro estanhado vs terminais de cobre nu, comparação de resistência à corrosão. Cobre estanhado é mais adequado para o clima úmido da América do Sul.'
-    },
-    tags: ['Test', 'Corrosion', 'Copper']
-  },
-  {
-    icon: '💵',
-    title: {
-      zh: '价格对比：同标准省30%',
-      en: 'Price Comparison: 30% Cheaper, Same Standard',
-      es: 'Comparación de Precios: 30% Más Barato, Misma Norma',
-      pt: 'Comparação de Preços: 30% Mais Barato, Mesma Norma'
-    },
-    desc: {
-      zh: '同等UL标准，比当地品牌便宜30%。品质不变，成本更优。',
-      en: 'Same UL standard, 30% cheaper than local brands. Same quality, better cost.',
-      es: 'Misma norma UL, 30% más barato que las marcas locales. Misma calidad, mejor costo.',
-      pt: 'Mesma norma UL, 30% mais barato que marcas locais. Mesma qualidade, melhor custo.'
-    },
-    tags: ['Price', 'UL', '30% Off']
-  }
-];
 
 // ==================== SPEC COMPARISON TABLE (NEW 2026-08-09) ====================
 const specTable = [
@@ -1528,36 +1357,6 @@ function renderProducts() {
   });
 }
 
-// ==================== RENDER VIDEO SCRIPTS ====================
-function renderVideoScripts() {
-  const grid = document.getElementById('videoScriptsGrid');
-  grid.innerHTML = videoScripts.map(v => `
-    <div class="content-card">
-      <span class="content-card-icon">${v.icon}</span>
-      <h4 class="content-card-title">${v.title[currentLang]}</h4>
-      <p class="content-card-desc">${v.desc[currentLang]}</p>
-      <div class="content-card-tags">
-        ${v.tags.map(t => `<span class="content-card-tag">${t}</span>`).join('')}
-      </div>
-    </div>
-  `).join('');
-}
-
-// ==================== RENDER KNOWLEDGE CARDS ====================
-function renderKnowledgeCards() {
-  const grid = document.getElementById('knowledgeGrid');
-  grid.innerHTML = knowledgeCards.map(k => `
-    <div class="content-card">
-      <span class="content-card-icon">${k.icon}</span>
-      <h4 class="content-card-title">${k.title[currentLang]}</h4>
-      <p class="content-card-desc">${k.desc[currentLang]}</p>
-      <div class="content-card-tags">
-        ${k.tags.map(t => `<span class="content-card-tag">${t}</span>`).join('')}
-      </div>
-    </div>
-  `).join('');
-}
-
 // ==================== RENDER FAQ (NEW 2026-08-24) ====================
 function renderFAQ() {
   const list = document.getElementById('faqList');
@@ -1692,8 +1491,6 @@ function updateLanguage(lang) {
   renderSpecTable();
   renderFAQ();
   renderCases();
-  renderVideoScripts();
-  renderKnowledgeCards();
   renderBlog();
 }
 
